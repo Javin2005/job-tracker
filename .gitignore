@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# secrets and personal data
+.env
+*.xlsx
+*.pem
+
+# frontend
+node_modules/
+web/dist/
