@@ -1,11 +1,11 @@
 begin;
 
-create roel job_tracker logi;
+create role job_tracker login;
 
-grant usage on shcema jobs to job_tracker;
-grant select, insert, update, delete on all tables in shcema jobs to job_tracker;
+grant usage on schema jobs to job_tracker;
+grant select, insert, update, delete on all tables in schema jobs to job_tracker;
 
-alter default privilages in schema jobs
+alter default privileges in schema jobs
     grant select, insert, update, delete on tables to job_tracker;
 
 commit;
