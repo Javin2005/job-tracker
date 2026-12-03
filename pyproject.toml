@@ -7,7 +7,9 @@ authors = [
     { name = "docpro", email = "christiancarlsonwork@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "psycopg-pool>=3.3.3",
+]
 
 [project.scripts]
 job-tracker = "job_tracker:main"
