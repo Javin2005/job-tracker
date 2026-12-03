@@ -1,10 +1,10 @@
 [project]
 name = "job-tracker"
 version = "0.1.0"
-description = "Add your description here"
+description = "Trying to build a small job application tool, that keeps my appilcations in mind"
 readme = "README.md"
 authors = [
-    { name = "docpro", email = "christiancarlsonwork@gmail.com" }
+    { name = "Javin Carlson", email = "christiancarlsonwork@gmail.com" }
 ]
 requires-python = ">=3.12"
 dependencies = [
